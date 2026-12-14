@@ -1,0 +1,4 @@
+interface:
+  display_name: "直播代看"
+  short_description: "从对话或 Excel 登记多场直播，完成代看、历史比对与带证据的报告"
+  default_prompt: "用 $live-review-mac 代看我指定的场次，先登记，再汇总每场的发现和证据。"

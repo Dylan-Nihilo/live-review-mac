@@ -1,0 +1,11 @@
+data/
+.venv/
+.env*
+.DS_Store
+__pycache__/
+*.xlsx
+*.html
+*.webm
+*.mp4
+*.mkv
+*.log
